@@ -1,0 +1,16 @@
+{
+  "combined_submission_checks_passed": true,
+  "problem_a_output_pairs": 30392,
+  "problem_a_frozen_artifacts_match": true,
+  "problem_b_answers": 30,
+  "organizer_format_checkers_passed": true,
+  "offline_native_python_abis": [
+    "cp310",
+    "cp311",
+    "cp312",
+    "cp313",
+    "cp314"
+  ],
+  "largest_file_bytes": 3168906,
+  "largest_file": "Problem_A_Reconciler/wheels/rapidfuzz-3.14.5-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"
+}

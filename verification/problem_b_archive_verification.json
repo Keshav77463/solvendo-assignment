@@ -1,0 +1,15 @@
+{
+  "clean_archive_rebuild_passed": true,
+  "standard_library_only": true,
+  "paths_with_spaces_tested": true,
+  "exact_json_reproduction": true,
+  "original_input_files_unchanged": true,
+  "archive_sha256": "7be7fc337ac17f48359b8a6f588a3226253d248f7334b748c15cb224e847a6ce",
+  "sha256": {
+    "answers.json": "842d8e3915bd597bc887bcd47fa7674efe6d3b4e7fcb6a60f383fb9671e48c85",
+    "claims_check.json": "45cde000c8548ca9279a91fd63cfe751394f4315e4a8df5f1a6c81b5e99b0bee",
+    "claims.json": "18f316a9ab502668cb309fb9db27d2b9016315186e7dea78bf3c2bd9aaa5b350",
+    "check_format.py": "8424447a638334776af382bc4909656b51650dcf8f460409b2504f8d59660adf"
+  },
+  "checks": "OK: /tmp/solvendo B verify ace888bf/Problem_B_Verifier/answers.json is well-formed \u2014 30 answers.\nThis says nothing about whether they are correct.\nPASS: independent coverage, evidence-role and Brier-vector checks."
+}

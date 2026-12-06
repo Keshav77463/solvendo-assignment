@@ -1,0 +1,38 @@
+{
+  "clean_archive_replay_passed": true,
+  "identical_output_sha256": "e91213bb7632a4b5073e77ba12491519842de3ac9ae4b283555d543e7f88b5cb",
+  "archive_sha256": "46f326d4fa25815aa4304923dec65b5357f03d8f463b4648411b1fc20d3300f4",
+  "network_isolated": true,
+  "sample_key_in_input_directory": false,
+  "paths_with_spaces_tested": true,
+  "tests": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.005s\n\nOK",
+  "format_checker": "OK: /tmp/solvendo offline package zsnyue_b/fresh matches.csv is well-formed \u2014 30,392 unique pairs.\nThis says nothing about whether they are correct.",
+  "benchmark": {
+    "a_records": 50000,
+    "b_records": 50000,
+    "candidate_pairs": 877270,
+    "output_pairs": 30392,
+    "load_index_seconds": 2.909,
+    "runtime_seconds": 58.937,
+    "end_to_end_wall_seconds": 59.064,
+    "one_core_affinity": [
+      0
+    ],
+    "cpu": {
+      "model": "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz"
+    },
+    "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "network_routes": 0,
+    "network_isolated": true,
+    "maximum_child_rss_kib": 181668,
+    "matches_sha256": "e91213bb7632a4b5073e77ba12491519842de3ac9ae4b283555d543e7f88b5cb",
+    "model_sha256": "e90279cfbf929c5d5ea080c74e2363bcad12ca2c29c6b2183f9e878ee56a19bc",
+    "command": [
+      "/tmp/solvendo offline package zsnyue_b/Problem_A_Reconciler/run.sh",
+      "/tmp/solvendo offline package zsnyue_b/register inputs/register_a.csv",
+      "/tmp/solvendo offline package zsnyue_b/register inputs/register_b.csv",
+      "/tmp/solvendo offline package zsnyue_b/fresh matches.csv"
+    ]
+  }
+}
