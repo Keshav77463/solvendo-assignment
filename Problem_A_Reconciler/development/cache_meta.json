@@ -1,0 +1,18 @@
+{
+  "limit": 12,
+  "rows_by_split": {
+    "train": 1524,
+    "validation": 501,
+    "holdout": 475
+  },
+  "true_pairs_by_split": {
+    "train": 999,
+    "validation": 345,
+    "holdout": 305
+  },
+  "input_sha256": {
+    "register_a.csv": "c77214b2acfd60ed5206fb234c024dfb4d26a2e9cc34b414b20ceff90a07b23d",
+    "register_b.csv": "5548fbcef8b61d2db12a230554a4690ffd63175751577d9ed6480af2cd6ab7a4",
+    "sample_key.csv": "3cd3fdf63d8f4ab80302c40165d8c1385fe8841d1139215301b24e62003765bb"
+  }
+}

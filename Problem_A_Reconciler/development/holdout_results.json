@@ -1,0 +1,29 @@
+{
+  "true_positive": 281,
+  "false_positive": 4,
+  "false_negative": 24,
+  "precision": 0.9859649122807017,
+  "recall": 0.921311475409836,
+  "f1": 0.9525423728813559,
+  "candidate_recall": 0.980327868852459,
+  "candidate_pairs": 8548,
+  "true_pairs": 305,
+  "predicted_pairs": 285,
+  "a_records": 475,
+  "model_sha256": "e90279cfbf929c5d5ea080c74e2363bcad12ca2c29c6b2183f9e878ee56a19bc",
+  "model_and_threshold_frozen_before_evaluation": true,
+  "bootstrap_95_percent_intervals": {
+    "precision": [
+      0.9709090909090909,
+      0.9967105263157895
+    ],
+    "recall": [
+      0.8907849829351536,
+      0.9507704918032788
+    ],
+    "f1": [
+      0.9348878053663808,
+      0.9687025076529303
+    ]
+  }
+}

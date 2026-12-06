@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+
+# Preserve submitted artifacts and provenance hashes byte for byte.
+*.json -text whitespace=cr-at-eol
+*.csv -text
+**/check_format.py -text whitespace=cr-at-eol
+
+# Native Linux dependencies must survive checkout unchanged.
+*.so binary
+*.whl binary
+*.pdf binary
+*.png binary

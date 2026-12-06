@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.csv -text
+*.json -text
+check_format.py -text
+*.so binary
+*.whl binary

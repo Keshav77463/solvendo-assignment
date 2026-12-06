@@ -1,0 +1,28 @@
+{
+  "a_records": 50000,
+  "b_records": 50000,
+  "candidate_pairs": 877270,
+  "output_pairs": 30392,
+  "load_index_seconds": 3.232,
+  "runtime_seconds": 56.245,
+  "end_to_end_wall_seconds": 56.758,
+  "one_core_affinity": [
+    0
+  ],
+  "cpu": {
+    "model": "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz"
+  },
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "network_routes": 0,
+  "network_isolated": true,
+  "maximum_child_rss_kib": 181224,
+  "matches_sha256": "e91213bb7632a4b5073e77ba12491519842de3ac9ae4b283555d543e7f88b5cb",
+  "model_sha256": "e90279cfbf929c5d5ea080c74e2363bcad12ca2c29c6b2183f9e878ee56a19bc",
+  "command": [
+    "/mnt/d/downloads/solvendo-submission/Problem_A_Reconciler/run.sh",
+    "/mnt/d/downloads/solvendo-problem-a/register_a.csv",
+    "/mnt/d/downloads/solvendo-problem-a/register_b.csv",
+    "/mnt/d/downloads/solvendo-submission/Problem_A_Reconciler/matches.csv"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.9859649122807017,
+  "expected_recall": 0.921311475409836,
+  "expected_f1": 0.9525423728813559,
+  "how_you_measured": "The 2,500 labeled A records were split by grouped SHA-256 assignment into 1,524 training, 501 validation, and 475 final-holdout records. Known shared B matches and equal normalized core names with equal known jurisdiction were grouped; initially inspected key examples were training-only. Eight logistic and three boosted-tree settings were compared using training and validation only, and the threshold was selected for validation F1. The exported 80-tree model and threshold were frozen before the one-time holdout evaluation. On the holdout, the actual matches.csv contains 281 true positives, 4 false positives, and 24 false negatives against 305 true pairs. Precision excludes unsampled A rows; recall includes true pairs missed by candidate retrieval. An independent set-based evaluation of the emitted CSV agrees with the cached-feature evaluation. Reported expectations equal observed holdout scores, not a claim of known hidden-data performance. A 2,000-replicate A-record bootstrap gives the uncertainty intervals recorded in RESULTS.md; distribution shift and unknown entity dependencies are additional limitations."
+}

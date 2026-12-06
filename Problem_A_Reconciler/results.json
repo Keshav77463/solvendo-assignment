@@ -1,0 +1,131 @@
+{
+  "data_rows": {
+    "a": 50000,
+    "b": 50000,
+    "labeled_a": 2500,
+    "labeled_pairs": 1649
+  },
+  "splits": {
+    "train": 1524,
+    "validation": 501,
+    "holdout": 475
+  },
+  "validation": {
+    "model_type": "gradient_boosting",
+    "parameters": {
+      "n_estimators": 80,
+      "max_depth": 3,
+      "min_samples_leaf": 10,
+      "learning_rate": 0.1,
+      "random_state": 20261206
+    },
+    "threshold": 0.711125727319931,
+    "true_positive": 324,
+    "false_positive": 3,
+    "false_negative": 21,
+    "precision": 0.9908256880733946,
+    "recall": 0.9391304347826087,
+    "f1": 0.9642857142857143,
+    "candidate_recall": 0.9710144927536232,
+    "candidate_pairs": 8896,
+    "true_pairs": 345,
+    "predicted_pairs": 327
+  },
+  "holdout": {
+    "true_positive": 281,
+    "false_positive": 4,
+    "false_negative": 24,
+    "precision": 0.9859649122807017,
+    "recall": 0.921311475409836,
+    "f1": 0.9525423728813559,
+    "candidate_recall": 0.980327868852459,
+    "candidate_pairs": 8548,
+    "true_pairs": 305,
+    "predicted_pairs": 285,
+    "a_records": 475,
+    "model_sha256": "e90279cfbf929c5d5ea080c74e2363bcad12ca2c29c6b2183f9e878ee56a19bc",
+    "model_and_threshold_frozen_before_evaluation": true,
+    "bootstrap_95_percent_intervals": {
+      "precision": [
+        0.9709090909090909,
+        0.9967105263157895
+      ],
+      "recall": [
+        0.8907849829351536,
+        0.9507704918032788
+      ],
+      "f1": [
+        0.9348878053663808,
+        0.9687025076529303
+      ]
+    }
+  },
+  "runtime": {
+    "a_records": 50000,
+    "b_records": 50000,
+    "candidate_pairs": 877270,
+    "output_pairs": 30392,
+    "load_index_seconds": 3.232,
+    "runtime_seconds": 56.245,
+    "end_to_end_wall_seconds": 56.758,
+    "one_core_affinity": [
+      0
+    ],
+    "cpu": {
+      "model": "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz"
+    },
+    "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "network_routes": 0,
+    "network_isolated": true,
+    "maximum_child_rss_kib": 181224,
+    "matches_sha256": "e91213bb7632a4b5073e77ba12491519842de3ac9ae4b283555d543e7f88b5cb",
+    "model_sha256": "e90279cfbf929c5d5ea080c74e2363bcad12ca2c29c6b2183f9e878ee56a19bc",
+    "command": [
+      "/mnt/d/downloads/solvendo-submission/Problem_A_Reconciler/run.sh",
+      "/mnt/d/downloads/solvendo-problem-a/register_a.csv",
+      "/mnt/d/downloads/solvendo-problem-a/register_b.csv",
+      "/mnt/d/downloads/solvendo-submission/Problem_A_Reconciler/matches.csv"
+    ]
+  },
+  "independent_output_evaluation": {
+    "train": {
+      "true_positive": 939,
+      "false_positive": 3,
+      "false_negative": 60,
+      "precision": 0.9968152866242038,
+      "recall": 0.93993993993994,
+      "f1": 0.9675425038639877
+    },
+    "validation": {
+      "true_positive": 324,
+      "false_positive": 3,
+      "false_negative": 21,
+      "precision": 0.9908256880733946,
+      "recall": 0.9391304347826087,
+      "f1": 0.9642857142857143
+    },
+    "holdout": {
+      "true_positive": 281,
+      "false_positive": 4,
+      "false_negative": 24,
+      "precision": 0.9859649122807017,
+      "recall": 0.921311475409836,
+      "f1": 0.9525423728813559
+    }
+  },
+  "verification": {
+    "format_checker_passed": true,
+    "all_ids_in_inputs": true,
+    "no_duplicate_output_pairs": true,
+    "model_frozen_before_holdout": true,
+    "model_export_max_probability_error": 2.220446049250313e-16,
+    "network_isolated": true,
+    "one_core": true
+  },
+  "input_sha256": {
+    "register_a.csv": "c77214b2acfd60ed5206fb234c024dfb4d26a2e9cc34b414b20ceff90a07b23d",
+    "register_b.csv": "5548fbcef8b61d2db12a230554a4690ffd63175751577d9ed6480af2cd6ab7a4",
+    "sample_key.csv": "3cd3fdf63d8f4ab80302c40165d8c1385fe8841d1139215301b24e62003765bb"
+  }
+}
