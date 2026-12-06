@@ -18,4 +18,3 @@
 
 10. Calculate expected correct answers and expected Brier using the required probability distribution. Clearly distinguish estimates from measured results.
 
-11. Generate answers.json and claims_check.json. Check that all 30 claims appear exactly once and that the supplied format checker passes.
