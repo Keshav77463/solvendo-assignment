@@ -14,6 +14,8 @@
 - [x] Problem B's expected Brier arithmetic is independently checked.
 - [x] Actual Problem B accuracy and Brier are clearly distinguished from forecasts.
 - [x] Primary-source citations and research limitations are included.
+- [x] Reconstructed AI-assisted work logs for both problems are included in
+  `prompt_history/`, with their scope and limitations stated explicitly.
 - [x] `run.sh` has LF line endings and is tracked as executable in Git.
 - [x] Saved artifacts and native dependencies preserve their bytes on checkout.
 - [x] The combined ZIP contains both problem folders and the root documentation.

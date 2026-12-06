@@ -24,6 +24,10 @@ the original format checkers.
 │   ├── claims.json
 │   └── research/
 ├── verification/
+├── prompt_history/
+│   ├── README.md
+│   ├── problem_a.md
+│   └── problem_b.md
 ├── verify_repo.py
 ├── package_repo.py
 └── SUBMISSION_CHECKLIST.md
@@ -80,6 +84,13 @@ rounding) and **0.056624 expected Brier**. These are subjective forecasts;
 actual correctness and actual Brier were not measured because no gold answers
 were supplied. Claim c-18 has the lowest confidence, 0.72, with its staffing
 evidence limitation documented. See [the detailed results](Problem_B_Verifier/RESULTS.md).
+
+## AI-assistance record
+
+The [prompt_history/](prompt_history/) folder contains reconstructed,
+command-style work logs for both problems. These summarize the actual
+AI-assisted decisions, experiments and checks. They are clearly labeled as
+paraphrases rather than verbatim original messages or a complete terminal log.
 
 ## Verify the submitted files
 
