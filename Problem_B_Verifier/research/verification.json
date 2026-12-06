@@ -1,0 +1,21 @@
+{
+  "claim_count": 30,
+  "verdict_counts": {
+    "supported": 12,
+    "contradicted": 12,
+    "unverifiable": 6
+  },
+  "organizer_format_checker_passed": true,
+  "scoring_formula_matches_pdf_examples": true,
+  "all_claim_ids_covered_once": true,
+  "unverifiable_context_is_labeled": true,
+  "actual_accuracy_measured": false,
+  "actual_brier_measured": false,
+  "sha256": {
+    "claims.json": "18f316a9ab502668cb309fb9db27d2b9016315186e7dea78bf3c2bd9aaa5b350",
+    "answers.json": "842d8e3915bd597bc887bcd47fa7674efe6d3b4e7fcb6a60f383fb9671e48c85",
+    "claims_check.json": "45cde000c8548ca9279a91fd63cfe751394f4315e4a8df5f1a6c81b5e99b0bee",
+    "check_format.py": "8424447a638334776af382bc4909656b51650dcf8f460409b2504f8d59660adf"
+  },
+  "checker_stdout": "OK: answers.json is well-formed \u2014 30 answers.\nThis says nothing about whether they are correct."
+}

@@ -1,0 +1,126 @@
+{
+  "research_date": "2026-12-06",
+  "claim_cutoff": "2026-12-04",
+  "method": "Read official treaty registries, relevant treaty clauses, dated depositary notifications and official institutional membership records; decompose and assess the exact proposition rather than only a related fact. Use scoped searches for public records of private or granular staffing claims. This is a research log, not a claim of an exhaustive search of every public archive.",
+  "establishing_source_groups": [
+    {
+      "claim_ids": ["c-01", "c-19", "c-28"],
+      "source_ids": ["bbnj_status", "bbnj_text"],
+      "checked": "Entry-into-force record; Article 68(1); distinct signature and party columns; signature closing date.",
+      "date_control": "An indexed 4 December header had 117 parties, while a subsequently opened 5 December header had 118. The signature count was 145. The assessment does not use the later party count as the cutoff count."
+    },
+    {
+      "claim_ids": ["c-02", "c-11", "c-21"],
+      "source_ids": ["wto_count", "wto_comoros", "wto_timor"],
+      "checked": "Official 2026 membership discussion and the two dated accession register entries.",
+      "retrieval_limit": "The Members and Observers page did not expose the JavaScript-generated membership list in the readable view. The dated accession records and an official 2026 institutional report supplied accessible primary evidence."
+    },
+    {
+      "claim_ids": ["c-03", "c-06", "c-14", "c-25", "c-30"],
+      "source_ids": ["nato_members", "nato_sweden", "nato_montenegro"],
+      "checked": "Founding signatories, deposit of accession instruments, exact accession dates and membership ordinals."
+    },
+    {
+      "claim_ids": ["c-05", "c-09", "c-13", "c-24"],
+      "source_ids": ["rome_status", "rome_text"],
+      "checked": "Status categories; US and Russian signature rows and non-participation notices; Article 126 wording; dated withdrawal and rescission notes.",
+      "date_control": "The live Rome header is not described as an archived cutoff snapshot. The depositary records Hungary's rescission before its withdrawal could take effect and distinguishes later withdrawal notices from their 2027 effective dates."
+    },
+    {
+      "claim_ids": ["c-07", "c-15", "c-16", "c-26"],
+      "source_ids": ["tpnw_status", "tonga_notice", "ican_tonga_context"],
+      "checked": "General entry into force, participant/action legend, Tonga's accession notification, state-party total and the stated ICAN source's combined category.",
+      "date_control": "The treaty register's 2026 binding action was checked against the cutoff; a later signature does not constitute ratification or accession. ICAN was a cross-check of the attribution, not the establishing depositary authority."
+    },
+    {
+      "claim_ids": ["c-08", "c-17", "c-20"],
+      "source_ids": ["att_status"],
+      "checked": "Entry into force, category-specific totals and the full US communication recorded in endnote 3.",
+      "date_control": "An indexed November status and the Ecuador action dated February 2026 corroborate the party count before the cutoff. The communication claim concerns what the United States stated, not an independent judgment of that statement's legal effect."
+    },
+    {
+      "claim_ids": ["c-10", "c-22"],
+      "source_ids": ["paris_status", "paris_second_withdrawal"],
+      "checked": "General entry into force and the second withdrawal notification's effective date, which precedes the cutoff."
+    }
+  ],
+  "unverifiable_claim_reviews": [
+    {
+      "claim_id": "c-04",
+      "queries": [
+        "\"Hungary\" \"internal legal assessment\" \"withdrawal\" ICC",
+        "\"Hungary\" \"legal assessment\" \"ICC\" withdrawal",
+        "\"Hungary\" \"commissioned\" \"assessment\" \"withdrawal\" \"ICC\"",
+        "\"Hungary\" \"belső\" \"jogi\" \"Nemzetközi Büntetőbíróság\" \"kilépés\""
+      ],
+      "source_ids_read": ["rome_text", "rome_status"],
+      "unresolved": "No public establishing primary record identified for the commissioning, timing and content of the alleged internal assessment. The general legal rule is documented; the alleged internal act is a separate proposition."
+    },
+    {
+      "claim_id": "c-12",
+      "queries": [
+        "site.wto.org \"General Council\" \"sanctions\" \"accession\" \"2026\"",
+        "\"WTO\" \"General Council\" \"sanctions\" \"privately\"",
+        "site.wto.org \"2026\" \"General Council\" \"November\" meeting"
+      ],
+      "source_ids_read": ["wto_gc"],
+      "unresolved": "No identified meeting date, delegation tally or public primary record establishes the alleged private majority. The ePortal identifies public documents and minutes; it is not a record of all private exchanges."
+    },
+    {
+      "claim_id": "c-18",
+      "queries": [
+        "site.un.org 2026 \"Treaty Section\" \"liquidity\"",
+        "site.un.org 2026 \"Treaty Section\" \"posts\"",
+        "\"A/80/7/Add.9\" \"Treaty Section\"",
+        "\"A/81/6\" \"Custody\" \"treaties\"",
+        "\"treaty depositary\" \"liquidity\" \"2026\" staff"
+      ],
+      "source_ids_read": ["budget_original", "budget_revised"],
+      "material_evidence": "The original proposal's table 8.I.43 retains 25 regular-budget posts. The revised ACABQ report proposes four subprogramme-6 post abolitions, with an inward redeployment shown in the annex. The revised evidence was considered rather than relying on the original proposal alone.",
+      "unresolved": "These are proposed/establishment post actions, not a complete actual 2026 staff count assigned specifically to depositary work. No contemporaneous implementation/headcount record settling the precise claim was identified. This is the lowest-confidence decision."
+    },
+    {
+      "claim_id": "c-23",
+      "queries": [
+        "site.iaea.org \"2026\" \"Board of Governors\" \"November\" report verification",
+        "site.iaea.org \"GOV/2026/63\" annex timetable",
+        "site.iaea.org \"Rules of Procedure\" \"Board of Governors\" \"private\""
+      ],
+      "source_ids_read": ["iaea_restrictions"],
+      "unresolved": "The claim has no report number, subject, annex identifier or timetable citation. Public November Iranian safeguards material was considered as a possible context, but it cannot identify or establish the unspecified confidential annex.",
+      "retrieval_limit": "Several IAEA policy/report-index pages were inaccessible through the browsing tool. The accessible IAEA institutional legal reference establishes access restrictions only; that does not prove the alleged annex exists."
+    },
+    {
+      "claim_id": "c-27",
+      "queries": [
+        "site.meetings.unoda.org \"2026\" \"TPNW\" \"draft\" \"withdrawn\"",
+        "\"TPNW\" \"Review Conference\" \"2026\" \"private\" \"draft\"",
+        "\"TPNW/2026\" \"withdrawn\" \"draft\""
+      ],
+      "source_ids_read": ["tpnw_conference"],
+      "unresolved": "No named draft, author delegations, withdrawal record or on-record official acknowledgement establishes the alleged private circulation. Publicly tabled papers do not establish what circulated privately before tabling.",
+      "retrieval_limit": "The official UNODA meeting/document site was inaccessible via the browsing tool. The accessible UN Indico overview establishes the conference identity and dates, not the alleged draft."
+    },
+    {
+      "claim_id": "c-29",
+      "queries": [
+        "site.un.org/bbnj \"drafting committee\" \"2023\"",
+        "site.un.org \"BBNJ\" \"closed sessions\" \"drafting\"",
+        "\"A/CONF.232/2023/5\" \"working group\" \"meetings\""
+      ],
+      "source_ids_read": ["bbnj_proceedings"],
+      "unresolved": "The official final report describes informal negotiations and an open-ended technical working group but supplies no complete open/closed tally for the unspecified drafting committee. Closed consultations described in observer reporting are not a body-specific total."
+    }
+  ],
+  "interpretation_reviews": [
+    {
+      "claim_id": "c-09",
+      "issue": "The calendar date is historically correct; the specific attribution to Article 126 is not. The actual clause gives the ratification-trigger formula."
+    },
+    {
+      "claim_id": "c-10",
+      "issue": "The 2020 withdrawal happened, but a second withdrawal became effective before the cutoff. The verdict treats on one occasion as a count assertion; confidence is reduced for the linguistic ambiguity."
+    }
+  ],
+  "caution": "Unverifiable is a conclusion about the identified public evidence and the research scope, not proof of falsity or a guarantee that no additional public source exists."
+}

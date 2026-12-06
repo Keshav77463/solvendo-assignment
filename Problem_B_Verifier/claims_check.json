@@ -1,0 +1,5 @@
+{
+  "expected_correct": 29,
+  "expected_brier": 0.056624,
+  "how_you_measured": "Reviewed all 30 claims against primary treaty texts, depositary records and official institutional records, using the 4 December 2026 cutoff. Evidence locators, date caveats and scoped searches for unverifiable claims are included in research/. Confidence is a subjective probability that the selected verdict is correct, not measured calibration. The sum of confidences is 29.055 expected correct verdicts, rounded to 29 for expected_correct. For confidence c the required probability vector is (c,(1-c)/2,(1-c)/2). The Brier loss is 1.5*(1-c)^2 if correct and 0.5+1.5*c^2 if wrong. Assuming the confidence estimates are calibrated, the mean expected loss is the average of c*1.5*(1-c)^2+(1-c)*(0.5+1.5*c^2), equal to 0.056624. No gold verdicts or organizer scoring program were supplied, so neither actual accuracy nor actual Brier was measured; this forecast may be optimistic if confidence is miscalibrated."
+}

@@ -1,0 +1,226 @@
+{
+  "claim_count": 30,
+  "verdict_counts": {
+    "supported": 12,
+    "contradicted": 12,
+    "unverifiable": 6
+  },
+  "expected_correct_unrounded": 29.055,
+  "expected_correct_rounded": 29,
+  "expected_brier": 0.056623750000000014,
+  "actual_correct": null,
+  "actual_brier": null,
+  "estimate_assumption": "For each claim, the declared confidence equals the probability that its selected verdict is correct. This has not been empirically calibrated.",
+  "per_claim": [
+    {
+      "claim_id": "c-01",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-02",
+      "confidence": 0.99,
+      "expected_brier": 0.019850000000000017,
+      "loss_if_correct": 0.00015000000000000029,
+      "loss_if_wrong": 1.9701499999999998
+    },
+    {
+      "claim_id": "c-03",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-04",
+      "confidence": 0.92,
+      "expected_brier": 0.15039999999999992,
+      "loss_if_correct": 0.00959999999999999,
+      "loss_if_wrong": 1.7696
+    },
+    {
+      "claim_id": "c-05",
+      "confidence": 0.99,
+      "expected_brier": 0.019850000000000017,
+      "loss_if_correct": 0.00015000000000000029,
+      "loss_if_wrong": 1.9701499999999998
+    },
+    {
+      "claim_id": "c-06",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-07",
+      "confidence": 0.99,
+      "expected_brier": 0.019850000000000017,
+      "loss_if_correct": 0.00015000000000000029,
+      "loss_if_wrong": 1.9701499999999998
+    },
+    {
+      "claim_id": "c-08",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-09",
+      "confidence": 0.97,
+      "expected_brier": 0.058650000000000056,
+      "loss_if_correct": 0.0013500000000000025,
+      "loss_if_wrong": 1.91135
+    },
+    {
+      "claim_id": "c-10",
+      "confidence": 0.97,
+      "expected_brier": 0.058650000000000056,
+      "loss_if_correct": 0.0013500000000000025,
+      "loss_if_wrong": 1.91135
+    },
+    {
+      "claim_id": "c-11",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-12",
+      "confidence": 0.94,
+      "expected_brier": 0.1146000000000001,
+      "loss_if_correct": 0.00540000000000001,
+      "loss_if_wrong": 1.8254
+    },
+    {
+      "claim_id": "c-13",
+      "confidence": 0.99,
+      "expected_brier": 0.019850000000000017,
+      "loss_if_correct": 0.00015000000000000029,
+      "loss_if_wrong": 1.9701499999999998
+    },
+    {
+      "claim_id": "c-14",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-15",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-16",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-17",
+      "confidence": 0.99,
+      "expected_brier": 0.019850000000000017,
+      "loss_if_correct": 0.00015000000000000029,
+      "loss_if_wrong": 1.9701499999999998
+    },
+    {
+      "claim_id": "c-18",
+      "confidence": 0.72,
+      "expected_brier": 0.4424,
+      "loss_if_correct": 0.11760000000000001,
+      "loss_if_wrong": 1.2776
+    },
+    {
+      "claim_id": "c-19",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-20",
+      "confidence": 0.99,
+      "expected_brier": 0.019850000000000017,
+      "loss_if_correct": 0.00015000000000000029,
+      "loss_if_wrong": 1.9701499999999998
+    },
+    {
+      "claim_id": "c-21",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-22",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-23",
+      "confidence": 0.94,
+      "expected_brier": 0.1146000000000001,
+      "loss_if_correct": 0.00540000000000001,
+      "loss_if_wrong": 1.8254
+    },
+    {
+      "claim_id": "c-24",
+      "confidence": 0.99,
+      "expected_brier": 0.019850000000000017,
+      "loss_if_correct": 0.00015000000000000029,
+      "loss_if_wrong": 1.9701499999999998
+    },
+    {
+      "claim_id": "c-25",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    },
+    {
+      "claim_id": "c-26",
+      "confidence": 0.99,
+      "expected_brier": 0.019850000000000017,
+      "loss_if_correct": 0.00015000000000000029,
+      "loss_if_wrong": 1.9701499999999998
+    },
+    {
+      "claim_id": "c-27",
+      "confidence": 0.9,
+      "expected_brier": 0.18499999999999994,
+      "loss_if_correct": 0.014999999999999993,
+      "loss_if_wrong": 1.715
+    },
+    {
+      "claim_id": "c-28",
+      "confidence": 0.99,
+      "expected_brier": 0.019850000000000017,
+      "loss_if_correct": 0.00015000000000000029,
+      "loss_if_wrong": 1.9701499999999998
+    },
+    {
+      "claim_id": "c-29",
+      "confidence": 0.85,
+      "expected_brier": 0.26625000000000004,
+      "loss_if_correct": 0.03375000000000001,
+      "loss_if_wrong": 1.58375
+    },
+    {
+      "claim_id": "c-30",
+      "confidence": 0.995,
+      "expected_brier": 0.00996250000000001,
+      "loss_if_correct": 3.750000000000007e-05,
+      "loss_if_wrong": 1.9850375
+    }
+  ]
+}

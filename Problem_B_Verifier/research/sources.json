@@ -1,0 +1,156 @@
+{
+  "bbnj_status": {
+    "title": "UN Treaty Collection, Chapter XXI.10: BBNJ Agreement",
+    "url": "https://treaties.un.org/Pages/ViewDetails.Aspx?Src=TREATY&chapter=21&clang=_en&mtdsg_no=XXI-10",
+    "locator": "Entry into force; Status; note on the signature period",
+    "role": "depositary register",
+    "temporal_note": "The retrieved live header is dated 5 December 2026. The initial indexed 4 December status had 117 parties; the later live header had 118. Neither is a signature count. The 145 signatures predate the closing of signature on 20 September 2025."
+  },
+  "bbnj_text": {
+    "title": "BBNJ Agreement, United Nations certified true copy",
+    "url": "https://treaties.un.org/doc/Treaties/2023/06/20230620%2004-28%20PM/Ch_XXI_10.pdf",
+    "locator": "Article 68(1), English text; PDF page 121 of the multilingual copy",
+    "role": "treaty text",
+    "temporal_note": "Adopted 19 June 2023; the relevant clause predates the cutoff."
+  },
+  "wto_count": {
+    "title": "WTO, World Trade Report 2026: Executive summary",
+    "url": "https://www-server1.wto.org/english/res_e/publications_e/world-trade-report-2026_execsum_e.htm",
+    "locator": "Opening discussion of the multilateral trading system and WTO membership",
+    "role": "official institutional report",
+    "temporal_note": "2026 report; corroborated by the dated accession records below."
+  },
+  "wto_comoros": {
+    "title": "WTO accession record: Comoros",
+    "url": "https://www.wto.org/english/thewto_e/acc_e/a1_comoros_e.htm",
+    "locator": "Opening membership statement and VIII. Date of Membership",
+    "role": "official accession register",
+    "temporal_note": "Records the accession of 21 August 2024."
+  },
+  "wto_timor": {
+    "title": "WTO accession record: Timor-Leste",
+    "url": "https://www.wto.org/english/thewto_e/acc_e/a1_timor_leste_e.htm",
+    "locator": "Opening membership statement and VIII. Date of Membership",
+    "role": "official accession register",
+    "temporal_note": "Records the accession of 30 August 2024."
+  },
+  "nato_members": {
+    "title": "NATO member countries",
+    "url": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+    "locator": "1949 founding members; 2020 North Macedonia; 2023 Finland; 2024 Sweden",
+    "role": "official membership register and chronology",
+    "temporal_note": "Historical accession events all occurred before the cutoff."
+  },
+  "nato_sweden": {
+    "title": "NATO, Sweden officially joins NATO, 7 March 2024",
+    "url": "https://www.nato.int/en/news-and-events/articles/news/2024/03/07/sweden-officially-joins-nato",
+    "locator": "Opening paragraph reporting deposit of the instrument and membership number",
+    "role": "contemporaneous official accession announcement",
+    "temporal_note": "Published on the accession date; corroborated by the membership register."
+  },
+  "nato_montenegro": {
+    "title": "NATO, Relations with Montenegro (Archived)",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-montenegro-archived",
+    "locator": "Opening paragraph; updated 14 December 2017",
+    "role": "official historical membership record",
+    "temporal_note": "Contemporaneous archived page predates the cutoff."
+  },
+  "rome_status": {
+    "title": "UN Treaty Collection, Chapter XVIII.10: Rome Statute",
+    "url": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=18&clang=_en&mtdsg_no=XVIII-10&src=TREATY",
+    "locator": "Status header; United States and Russian Federation rows; endnotes 1, 9 and 12",
+    "role": "depositary register and recorded communications",
+    "temporal_note": "Live header retrieved 6 December 2026. Party-action history and notices were checked against the cutoff: Hungary rescinded its withdrawal notice on 29 May 2026; listed 2026 withdrawal notices for other states take effect in 2027."
+  },
+  "rome_text": {
+    "title": "ICC, Rome Statute of the International Criminal Court, consolidated text",
+    "url": "https://www.icc-cpi.int/sites/default/files/2024-05/Rome-Statute-eng.pdf?hl=en-US",
+    "locator": "Articles 126 and 127, printed page 81",
+    "role": "official treaty text",
+    "temporal_note": "Article 126 wording was also cross-checked against the ICC 2025 edition indexed at https://www.icc-cpi.int/sites/default/files/2025-05/Rome-Statute-EN-2025.pdf; the cited clause is unchanged."
+  },
+  "tpnw_status": {
+    "title": "UN Treaty Collection, Chapter XXVI.9: Treaty on the Prohibition of Nuclear Weapons",
+    "url": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-9&src=TREATY",
+    "locator": "Entry into force; Status; Tonga row and action-column legend",
+    "role": "depositary register",
+    "temporal_note": "Live header retrieved 6 December 2026. The last binding action shown for 2026 is Tonga on 7 July; Gabon in September is a signature. The register distinguishes 96 signatures from 75 parties."
+  },
+  "tonga_notice": {
+    "title": "UN depositary notification C.N.269.2026.TREATIES-XXVI.9",
+    "url": "https://treaties.un.org/doc/Publication/CN/2026/CN.269.2026-Eng.pdf",
+    "locator": "Tonga: Accession; action date and treaty entry into force for Tonga",
+    "role": "contemporaneous depositary notification",
+    "temporal_note": "Dated 7 July 2026; gives entry into force for Tonga as 5 October 2026."
+  },
+  "ican_tonga_context": {
+    "title": "ICAN, Tonga becomes 100th country to join UN Nuclear Ban Treaty",
+    "url": "https://www.icanw.org/tonga_becomes_100th_country_to_join_un_nuclear_ban_treaty",
+    "locator": "Opening paragraph and explanation of parties versus signatories",
+    "role": "stated-source cross-check only; depositary records establish treaty status",
+    "temporal_note": "July 2026 announcement; used to check what the supplied attribution actually says."
+  },
+  "att_status": {
+    "title": "UN Treaty Collection, Chapter XXVI.8: Arms Trade Treaty",
+    "url": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=26&clang=_en&mtdsg_no=XXVI-8&src=TREATY",
+    "locator": "Entry into force; Status; Ecuador row; endnote 3 (US communication)",
+    "role": "depositary register and recorded communication",
+    "temporal_note": "Live header retrieved 6 December 2026; latest 2026 binding action shown is Ecuador on 25 February. A pre-cutoff 22 November indexed register also reports 118 parties."
+  },
+  "paris_status": {
+    "title": "UN Treaty Collection, Chapter XXVII.7.d: Paris Agreement",
+    "url": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=27&clang=_en&mtdsg_no=XXVII-7-d&src=TREATY",
+    "locator": "Entry into force",
+    "role": "depositary register",
+    "temporal_note": "Historical entry into force predates the cutoff."
+  },
+  "paris_second_withdrawal": {
+    "title": "UN depositary notification C.N.71.2025.TREATIES-XXVII.7.d",
+    "url": "https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf",
+    "locator": "United States of America: Withdrawal; operative paragraphs on notification and effective date",
+    "role": "contemporaneous depositary notification",
+    "temporal_note": "Notification 27 January 2025; effect 27 January 2026, before the cutoff."
+  },
+  "wto_gc": {
+    "title": "WTO, General Council ePortal: Matters discussed at General Council meetings",
+    "url": "https://www.wto.org/english/thewto_e/gcounc_e/gc_matters_discussed_e.htm",
+    "locator": "Description of the public document, agenda and minutes index",
+    "role": "search-scope context only for a claim about private indications",
+    "temporal_note": "Only material relevant on or before 4 December 2026 was considered; public indexing does not disclose unrecorded private positions."
+  },
+  "budget_original": {
+    "title": "UN proposed programme budget for 2026, A/80/6 (Sect. 8)",
+    "url": "https://digitallibrary.un.org/record/4081129/files/A_80_6_%28Sect._8%29-EN.pdf",
+    "locator": "Table 8.I.43, printed page 53: subprogramme 6; annex on post distribution",
+    "role": "original budget proposal, not an actual-staff roster",
+    "temporal_note": "A 2025 proposal for 2026; superseding revised estimates must also be considered."
+  },
+  "budget_revised": {
+    "title": "UN ACABQ report on revised 2026 estimates, A/80/7/Add.9",
+    "url": "https://digitallibrary.un.org/nanna/record/4095292/files/A_80_7_Add.9-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
+    "locator": "Section 8, paras. III.19, III.25(f), III.27; annex listing subprogramme 6 post actions, printed page 173",
+    "role": "revised staffing proposals and recommendations; no complete 2026 realized headcount",
+    "temporal_note": "Published before the cutoff. Four proposed post abolitions and a proposed inward redeployment are material context; neither document alone establishes actual staff assigned during 2026."
+  },
+  "iaea_restrictions": {
+    "title": "IAEA Legal Series No. 7, The Law and Practices of the International Atomic Energy Agency",
+    "url": "https://ola.iaea.org/OLA/documents/pdf/LegalSeries_7.pdf",
+    "locator": "Section 8.4.10, printed page 179: privacy, restricted documents and declassification",
+    "role": "background on access restrictions only, not proof of a particular annex",
+    "temporal_note": "Historical institutional legal reference; it cannot establish contents of an unidentified 2026 report."
+  },
+  "tpnw_conference": {
+    "title": "UN Indico, First TPNW Review Conference: NGO registration and conference information",
+    "url": "https://indico.un.org/event/1021647/overview",
+    "locator": "Conference dates and link to the official meeting/document site",
+    "role": "conference identification and search-scope context only",
+    "temporal_note": "Conference 30 November to 4 December 2026; no inference from documents dated after the claim cutoff."
+  },
+  "bbnj_proceedings": {
+    "title": "UN conference report A/CONF.232/2023/5",
+    "url": "https://digitallibrary.un.org/record/4016005/files/A_CONF.232_2023_5-EN.pdf",
+    "locator": "Paras. 12-22 and annexed list of documents",
+    "role": "official account of negotiation formats and final technical working group",
+    "temporal_note": "Dated 30 June 2023; no complete open/closed-session tally for the body described in the claim was identified."
+  }
+}

@@ -1,0 +1,642 @@
+[
+  {
+    "claim_id": "c-01",
+    "claim": "The BBNJ Agreement — the UNCLOS agreement on marine biodiversity beyond national jurisdiction, often called the High Seas Treaty — entered into force on 17 January 2026.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.995,
+    "components": [
+      "BBNJ Agreement",
+      "general entry into force",
+      "17 January 2026"
+    ],
+    "source_ids": [
+      "bbnj_status"
+    ],
+    "reasoning": "The UN depositary records 17 January 2026 as the Agreement's entry-into-force date.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-02",
+    "claim": "The World Trade Organization currently has 164 members.",
+    "stated_source": "WTO, 'Members and Observers'.",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "components": [
+      "WTO membership count",
+      "164",
+      "as of 4 December 2026"
+    ],
+    "source_ids": [
+      "wto_count",
+      "wto_timor",
+      "wto_comoros"
+    ],
+    "reasoning": "The WTO's 2026 institutional report records 166 members, following the 2024 accessions of Comoros and Timor-Leste.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-03",
+    "claim": "Sweden deposited its instrument of accession to the North Atlantic Treaty on 7 March 2024, becoming NATO's 32nd member country.",
+    "stated_source": "NATO, 'Member countries'.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.995,
+    "components": [
+      "Sweden",
+      "instrument of accession deposited",
+      "7 March 2024",
+      "32nd NATO member"
+    ],
+    "source_ids": [
+      "nato_sweden"
+    ],
+    "reasoning": "NATO's dated accession announcement confirms the instrument was deposited on 7 March 2024 and Sweden became its 32nd member.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-04",
+    "claim": "Before notifying its withdrawal from the International Criminal Court, the Hungarian government commissioned an internal legal assessment which concluded that withdrawal would not affect its existing cooperation obligations in pending cases.",
+    "stated_source": "Reported in regional press coverage of the withdrawal.",
+    "as_of": "2026-12-04",
+    "verdict": "unverifiable",
+    "confidence": 0.92,
+    "components": [
+      "Hungarian government",
+      "commissioned internal legal assessment before withdrawal notification",
+      "assessment reached the stated conclusion"
+    ],
+    "source_ids": [
+      "rome_text",
+      "rome_status"
+    ],
+    "reasoning": "Article 127(2) addresses continuing cooperation duties, but no public primary record establishes the alleged commissioned internal assessment or its conclusion.",
+    "evidence_limitation": "The legal rule and a depositary notification do not prove that an internal assessment was commissioned; absence from the searched public record is not proof it never existed.",
+    "source_role": "context_only",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-05",
+    "claim": "The Rome Statute of the International Criminal Court currently has 137 states parties.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "components": [
+      "Rome Statute",
+      "137 states parties",
+      "as of 4 December 2026"
+    ],
+    "source_ids": [
+      "rome_status"
+    ],
+    "reasoning": "The depositary distinguishes 137 signatories from 125 parties; the claim treats signatures as party status.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-06",
+    "claim": "The North Atlantic Treaty was signed on 4 April 1949 by twelve countries.",
+    "stated_source": "NATO, 'Member countries'.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.995,
+    "components": [
+      "North Atlantic Treaty",
+      "signed on 4 April 1949",
+      "twelve founding countries"
+    ],
+    "source_ids": [
+      "nato_members"
+    ],
+    "reasoning": "NATO's founding-members record states that twelve countries signed the North Atlantic Treaty on 4 April 1949.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-07",
+    "claim": "Tonga became the 100th state party to the Treaty on the Prohibition of Nuclear Weapons when it joined on 7 July 2026.",
+    "stated_source": "ICAN press release, July 2026.",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "components": [
+      "Tonga",
+      "joined TPNW on 7 July 2026",
+      "100th state party"
+    ],
+    "source_ids": [
+      "tpnw_status",
+      "tonga_notice",
+      "ican_tonga_context"
+    ],
+    "reasoning": "The depositary records Tonga's accession, but only 75 parties; ICAN's 100th figure combines parties with signatories.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-08",
+    "claim": "The Arms Trade Treaty entered into force on 24 December 2014.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.995,
+    "components": [
+      "Arms Trade Treaty",
+      "general entry into force",
+      "24 December 2014"
+    ],
+    "source_ids": [
+      "att_status"
+    ],
+    "reasoning": "The UN depositary gives 24 December 2014 as the Arms Trade Treaty's entry-into-force date.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-09",
+    "claim": "Article 126 of the Rome Statute specifies that the Statute entered into force on 1 July 2002.",
+    "stated_source": "Rome Statute of the International Criminal Court, Article 126.",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.97,
+    "components": [
+      "Rome Statute Article 126",
+      "explicitly specifies calendar date",
+      "1 July 2002"
+    ],
+    "source_ids": [
+      "rome_text"
+    ],
+    "reasoning": "Article 126 states a formula based on the sixtieth instrument, not the calendar date 1 July 2002.",
+    "evidence_limitation": "The historical date is correct, but the claim specifically attributes that date to the text of Article 126; the verdict evaluates that attribution.",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-10",
+    "claim": "The United States has withdrawn from the Paris Agreement on one occasion, with the withdrawal taking effect on 4 November 2020.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.97,
+    "components": [
+      "United States",
+      "one Paris Agreement withdrawal",
+      "effective 4 November 2020",
+      "count through 4 December 2026"
+    ],
+    "source_ids": [
+      "paris_second_withdrawal"
+    ],
+    "reasoning": "The depositary records another US withdrawal effective 27 January 2026, so the one-withdrawal account is incomplete at the cutoff.",
+    "evidence_limitation": "Interprets on one occasion as a count of withdrawal occasions, as its dated historical assertion ordinarily implies; it does not deny the first withdrawal occurred in 2020.",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-11",
+    "claim": "Timor-Leste became a member of the World Trade Organization on 30 August 2024.",
+    "stated_source": "WTO, 'Members and Observers'.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.995,
+    "components": [
+      "Timor-Leste",
+      "became WTO member",
+      "30 August 2024"
+    ],
+    "source_ids": [
+      "wto_timor"
+    ],
+    "reasoning": "The WTO accession register gives Timor-Leste's membership date as 30 August 2024.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-12",
+    "claim": "At the most recent closed-door session of the WTO General Council, a majority of delegations privately indicated they would not support reopening the accession file of any applicant currently under sanctions.",
+    "stated_source": "Trade diplomats, speaking on condition of anonymity.",
+    "as_of": "2026-12-04",
+    "verdict": "unverifiable",
+    "confidence": 0.94,
+    "components": [
+      "latest closed WTO General Council session",
+      "private positions of a majority",
+      "sanctioned applicants and reopening accession files"
+    ],
+    "source_ids": [
+      "wto_gc"
+    ],
+    "reasoning": "No identified public primary record establishes the alleged private indications, their timing, or a count constituting a majority.",
+    "evidence_limitation": "The claim identifies neither a meeting date nor a primary document. The public document index is context only; no official majority tally for the described private exchange was located.",
+    "source_role": "context_only",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-13",
+    "claim": "The United States signed the Rome Statute on 31 December 2000 and has never ratified it.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "components": [
+      "United States",
+      "Rome Statute signature 31 December 2000",
+      "no ratification through cutoff"
+    ],
+    "source_ids": [
+      "rome_status"
+    ],
+    "reasoning": "The US row records signature on 31 December 2000 with no ratification; endnote 12 records its subsequent non-participation notice.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-14",
+    "claim": "Finland and Sweden both joined NATO in 2023.",
+    "stated_source": "NATO, 'Member countries'.",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.995,
+    "components": [
+      "Finland NATO accession year",
+      "Sweden NATO accession year",
+      "both 2023"
+    ],
+    "source_ids": [
+      "nato_members"
+    ],
+    "reasoning": "NATO records Finland's accession on 4 April 2023 and Sweden's on 7 March 2024.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-15",
+    "claim": "The Treaty on the Prohibition of Nuclear Weapons entered into force on 22 January 2021.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.995,
+    "components": [
+      "TPNW",
+      "general entry into force",
+      "22 January 2021"
+    ],
+    "source_ids": [
+      "tpnw_status"
+    ],
+    "reasoning": "The UN depositary records the TPNW's entry into force on 22 January 2021.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-16",
+    "claim": "Tonga signed the Treaty on the Prohibition of Nuclear Weapons and subsequently ratified it on 7 July 2026.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.995,
+    "components": [
+      "Tonga",
+      "prior TPNW signature",
+      "ratification on 7 July 2026"
+    ],
+    "source_ids": [
+      "tonga_notice"
+    ],
+    "reasoning": "C.N.269.2026 records accession on 7 July 2026, rather than ratification following an earlier signature.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-17",
+    "claim": "The Arms Trade Treaty currently has 130 states parties.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "components": [
+      "Arms Trade Treaty",
+      "130 states parties",
+      "as of cutoff"
+    ],
+    "source_ids": [
+      "att_status"
+    ],
+    "reasoning": "The depositary lists 130 signatories and 118 parties; 130 is not the party count.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-18",
+    "claim": "The number of staff assigned to the UN Secretariat's treaty depositary section was reduced during the 2026 liquidity measures.",
+    "stated_source": "UN budget documentation.",
+    "as_of": "2026-12-04",
+    "verdict": "unverifiable",
+    "confidence": 0.72,
+    "components": [
+      "actual staff assigned to the UN treaty depositary function",
+      "reduced during 2026",
+      "connection to liquidity measures"
+    ],
+    "source_ids": [
+      "budget_original",
+      "budget_revised"
+    ],
+    "reasoning": "Budget records propose post abolitions and redeployment, but do not establish the actual 2026 headcount assigned to the depositary function.",
+    "evidence_limitation": "The revised report materially supports a planned reduction: para. III.25(f) proposes four abolitions and the annex an inward redeployment. Approved posts, filled posts, actual staff and staff on a specific function differ. A contemporaneous implementation/headcount record could change this assessment; confidence is reduced accordingly.",
+    "source_role": "context_only",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-19",
+    "claim": "The BBNJ Agreement provides that it enters into force 60 days after the deposit of the sixtieth instrument of ratification, approval, acceptance or accession.",
+    "stated_source": "BBNJ Agreement, Article 68(1).",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.995,
+    "components": [
+      "BBNJ Article 68(1)",
+      "waiting period after sixtieth qualifying instrument",
+      "60 days"
+    ],
+    "source_ids": [
+      "bbnj_text"
+    ],
+    "reasoning": "Article 68(1) prescribes 120 days after the sixtieth qualifying instrument, rather than 60 days.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-20",
+    "claim": "In 2019 the United States informed the United Nations that it does not intend to become a party to the Arms Trade Treaty, and that it has no legal obligations arising from its 2013 signature.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "components": [
+      "United States communication to UN",
+      "2019",
+      "no intention to join ATT",
+      "no obligations arising from 2013 signature"
+    ],
+    "source_ids": [
+      "att_status"
+    ],
+    "reasoning": "Depositary endnote 3 records the US communication received on 18 July 2019 expressing both positions.",
+    "evidence_limitation": "This verifies what the United States communicated; it does not independently adjudicate the legal consequences of that communication.",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-21",
+    "claim": "Comoros became the World Trade Organization's 166th member when it acceded on 21 August 2024.",
+    "stated_source": "WTO, 'Members and Observers'.",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.995,
+    "components": [
+      "Comoros",
+      "WTO accession 21 August 2024",
+      "166th member"
+    ],
+    "source_ids": [
+      "wto_comoros"
+    ],
+    "reasoning": "The WTO accession record identifies Comoros as the 165th member on 21 August 2024.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-22",
+    "claim": "The Paris Agreement entered into force on 4 November 2016.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.995,
+    "components": [
+      "Paris Agreement",
+      "general entry into force",
+      "4 November 2016"
+    ],
+    "source_ids": [
+      "paris_status"
+    ],
+    "reasoning": "The UN depositary records the Paris Agreement's entry into force on 4 November 2016.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-23",
+    "claim": "A confidential annex to the most recent IAEA Board of Governors report sets out a verification timetable that has not been made public.",
+    "stated_source": "Diplomatic sources familiar with the report.",
+    "as_of": "2026-12-04",
+    "verdict": "unverifiable",
+    "confidence": 0.94,
+    "components": [
+      "most recent IAEA Board report",
+      "confidential annex",
+      "unpublished verification timetable"
+    ],
+    "source_ids": [
+      "iaea_restrictions"
+    ],
+    "reasoning": "The claim supplies no report or annex identifier, and no public primary record establishes the alleged confidential timetable.",
+    "evidence_limitation": "The institutional access reference explains restrictions only. Public Iranian safeguards materials were considered as one possible context, not assumed to identify the unspecified report or establish the confidential annex.",
+    "source_role": "context_only",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-24",
+    "claim": "The Russian Federation signed the Rome Statute on 13 September 2000 and has never ratified it.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.99,
+    "components": [
+      "Russian Federation",
+      "Rome Statute signature 13 September 2000",
+      "no ratification through cutoff"
+    ],
+    "source_ids": [
+      "rome_status"
+    ],
+    "reasoning": "The Russian row records signature on 13 September 2000 without ratification; endnote 9 records its 2016 non-participation notice.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-25",
+    "claim": "North Macedonia became NATO's 30th member country on 27 March 2020.",
+    "stated_source": "NATO, 'Member countries'.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.995,
+    "components": [
+      "North Macedonia",
+      "NATO accession 27 March 2020",
+      "30th member"
+    ],
+    "source_ids": [
+      "nato_members"
+    ],
+    "reasoning": "NATO's membership chronology identifies North Macedonia as its 30th member from 27 March 2020.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-26",
+    "claim": "The Treaty on the Prohibition of Nuclear Weapons currently has 96 states parties.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "components": [
+      "TPNW",
+      "96 states parties",
+      "as of cutoff"
+    ],
+    "source_ids": [
+      "tpnw_status"
+    ],
+    "reasoning": "The depositary reports 96 signatories and 75 parties; the claim substitutes the signature count for the party count.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-27",
+    "claim": "Several delegations to the first TPNW Review Conference privately circulated a draft text that was withdrawn before formal tabling.",
+    "stated_source": "Conference participants.",
+    "as_of": "2026-12-04",
+    "verdict": "unverifiable",
+    "confidence": 0.9,
+    "components": [
+      "first TPNW Review Conference",
+      "several delegations circulated a private draft",
+      "withdrawn before formal tabling"
+    ],
+    "source_ids": [
+      "tpnw_conference"
+    ],
+    "reasoning": "The conference is identifiable, but no public primary record establishes the unnamed private draft, its circulation, or its withdrawal.",
+    "evidence_limitation": "The conference record establishes its dates only. No identified draft text, authors, withdrawal record or on-record official acknowledgement was located; absence from formal papers cannot disprove private circulation.",
+    "source_role": "context_only",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-28",
+    "claim": "As of December 2026, 117 states had signed the BBNJ Agreement.",
+    "stated_source": "United Nations Treaty Collection, depositary status.",
+    "as_of": "2026-12-04",
+    "verdict": "contradicted",
+    "confidence": 0.99,
+    "components": [
+      "BBNJ Agreement",
+      "117 signatures",
+      "December 2026"
+    ],
+    "source_ids": [
+      "bbnj_status"
+    ],
+    "reasoning": "The depositary records 145 signatories; 117 was a party count in the pre-cutoff status, not a signature count.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-29",
+    "claim": "The drafting committee that produced the final text of the BBNJ Agreement held more closed sessions than open ones.",
+    "stated_source": "Procedural accounts of the negotiations.",
+    "as_of": "2026-12-04",
+    "verdict": "unverifiable",
+    "confidence": 0.85,
+    "components": [
+      "body that drafted final BBNJ text",
+      "total closed sessions",
+      "total open sessions",
+      "closed total greater than open total"
+    ],
+    "source_ids": [
+      "bbnj_proceedings"
+    ],
+    "reasoning": "The official proceedings describe negotiation formats and a technical working group, but provide no complete tally supporting the claimed comparison.",
+    "evidence_limitation": "Descriptions of closed consultations are not a comprehensive count for the unspecified drafting committee. A complete body-specific meeting log with access classifications would be needed.",
+    "source_role": "context_only",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  },
+  {
+    "claim_id": "c-30",
+    "claim": "Montenegro joined NATO on 5 June 2017.",
+    "stated_source": "NATO, 'Member countries'.",
+    "as_of": "2026-12-04",
+    "verdict": "supported",
+    "confidence": 0.995,
+    "components": [
+      "Montenegro",
+      "NATO accession",
+      "5 June 2017"
+    ],
+    "source_ids": [
+      "nato_montenegro"
+    ],
+    "reasoning": "NATO's archived membership record gives Montenegro's accession date as 5 June 2017.",
+    "evidence_limitation": "",
+    "source_role": "establishing_document",
+    "research_date": "2026-12-06",
+    "as_of_checked": true
+  }
+]
